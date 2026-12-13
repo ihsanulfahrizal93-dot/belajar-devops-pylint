@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+ENV/
+
+# Contoh kode buruk hanya untuk latihan di branch uji (bukan untuk main)
+latihan/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
